@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://khazemali88-art.github.io/Quickkit/sitemap.xml

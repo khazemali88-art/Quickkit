@@ -1,0 +1,18 @@
+QUICKKIT 2.0 — SEO files
+
+Upload these files to the ROOT of your GitHub Pages repository, beside index.html:
+- index.html
+- robots.txt
+- sitemap.xml
+
+Then open Google Search Console with help from a parent/guardian if needed:
+1. Add the exact URL-prefix property: https://khazemali88-art.github.io/Quickkit/
+2. Complete the verification steps Google gives you.
+3. Submit this sitemap URL:
+   https://khazemali88-art.github.io/Quickkit/sitemap.xml
+
+Important:
+- Submitting a sitemap does not guarantee indexing or rankings.
+- Google may take time to crawl the site.
+- Add genuinely useful, original content and keep tools working.
+- Do not add ads until the site has useful content and the relevant account is approved.
